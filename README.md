@@ -23,18 +23,6 @@ The installer:
 
 ---
 
-## Multi-Node Fleet Rollout
-
-To deploy across multiple Pis from your workstation over SSH:
-
-```bash
-for node in tomato@10.0.0.5 tomato@10.0.0.6 tomato@10.0.0.7; do
-  echo ">>> Deploying to $node <<<"
-  ssh -t "$node" "curl -fsSL https://raw.githubusercontent.com/thanneman79/rpi-rack-oled-menu/main/deploy-oled.sh | sudo bash"
-done
-```
-
----
 
 ## Hardware Wiring (40-Pin GPIO Header)
 
